@@ -44,7 +44,7 @@ When Jesus sent out his first messengers, he told them this:
 
 > *"Heal the sick, cleanse the lepers, raise the dead, cast out devils: freely ye have received, freely give." (Matthew 10:8, KJV)*
 
-We didn't pay for grace, so we don't sell it. No paywall, no sign-up gate, no premium edition. The Bibles we quote are public domain, so anybody can copy them, print them, read them aloud, and pass them on.
+We didn't pay for grace, so we don't sell it. No paywall, no sign-up gate, no premium edition. The Bibles we quote are public domain (see [SOURCES.md](../SOURCES.md) for each edition, including a note on the KJV in the UK), so anybody can copy them, print them, read them aloud, and pass them on.
 
 ## Carried by love, not pressure
 

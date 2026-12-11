@@ -5,7 +5,7 @@ Five short posts (under 280 characters each) and three one-line messages for rad
 ## Posts
 
 **1.**
-The sky preaches without saying a word. *"Their line is gone out through all the earth"* (Psalm 19:4, KJV) Now it's our turn to say it out loud, in every language, for free.
+The sky declares God's glory without saying a word. *"Their line is gone out through all the earth"* (Psalm 19:4, KJV) Now it's our turn to speak the good news out loud, in every language, for free.
 
 
 **2.**
@@ -13,7 +13,7 @@ People can't hear what they can't understand. *"Faith cometh by hearing, and hea
 
 
 **3.**
-No paywall on grace. *"Freely ye have received, freely give"* (Matthew 10:8, KJV) Public-domain Bibles, free to read, copy, and share.
+No paywall on grace. *"Freely ye have received, freely give"* (Matthew 10:8, KJV) Public-domain Bibles (see SOURCES.md), free to read, copy, and share.
 
 
 **4.**

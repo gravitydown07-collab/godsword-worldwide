@@ -10,7 +10,7 @@ When Nathanael doubted that anything good could come out of a small town like Na
 
 That's all this is: an invitation to read God's Word for yourself, in your own language, for free.
 
-The verses we share come from public-domain Bibles, so you can copy them, print them, read them out loud to your kids, or send them to someone you love. Nobody is tracking you for it, and nobody is going to chase you if you walk away.
+The verses we share come from public-domain Bibles (see [SOURCES.md](../SOURCES.md)), so you can copy them, print them, read them out loud to your kids, or send them to someone you love. This project asks nothing of you and collects nothing about you, and nobody is going to chase you if you walk away.
 
 Jesus put it like this:
 

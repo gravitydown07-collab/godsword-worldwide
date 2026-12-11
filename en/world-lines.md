@@ -14,11 +14,11 @@ Lines for the places in the virtual world (dawn meadow to galaxy) where words ap
 
 **Passage:**
 
-> *"For whosoever shall call upon the name of the Lord shall be saved. How then shall they call on him in whom they have not believed? and how shall they believe in him of whom they have not heard? and how shall they hear without a preacher? And how shall they preach, except they be sent? as it is written, How beautiful are the feet of them that preach the gospel of peace, and bring glad tidings of good things! So then faith cometh by hearing, and hearing by the word of God." (Romans 10:13–15, 17, KJV)*
+> *"For whosoever shall call upon the name of the Lord shall be saved. How then shall they call on him in whom they have not believed? and how shall they believe in him of whom they have not heard? and how shall they hear without a preacher? And how shall they preach, except they be sent? as it is written, How beautiful are the feet of them that preach the gospel of peace, and bring glad tidings of good things! … So then faith cometh by hearing, and hearing by the word of God." (Romans 10:13–15, 17, KJV)*
 
 **Invitation:**
 
-Sit as long as you like. These words were written for you, in your own language. When you're ready, take them home. Find a church near you where people read this book together, and knock on a neighbor's door. The Word was meant to be shared at real tables, with real faces. Nobody here will rush you.
+Sit as long as you like. These words are offered to you here, in your own language. When you're ready, take them home. Find a church near you where people read this book together, and knock on a neighbor's door. The Word was meant to be shared at real tables, with real faces. Nobody here will rush you.
 
 ## 4. Portal threshold words (not Scripture)
 
