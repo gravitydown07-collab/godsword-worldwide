@@ -1,6 +1,6 @@
 # A voz deles saiu por toda a terra: a Palavra de Deus para cada pessoa, em cada língua
 
-> *Esta é uma tradução. O texto em inglês é o que vale, e correções são bem-vindas. A prosa foi traduzida com ajuda de IA e aguarda revisão de falantes nativos. Os versículos bíblicos vêm das edições publicadas indicadas (Bíblia Portuguesa Mundial, domínio público), com a King James Version (KJV) ao lado.* [Original em inglês](../en/teaching.md)
+> *Esta é uma tradução. O texto em inglês é o que vale, e correções são bem-vindas. A prosa foi traduzida com ajuda de IA e aguarda revisão de falantes nativos. Os versículos bíblicos vêm das edições publicadas indicadas (Bíblia Portuguesa Mundial, colocada em domínio público pelos seus tradutores), com a King James Version (KJV) ao lado.* [Original em inglês](../en/teaching.md)
 
 > *“Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna.” (João 3:16, Bíblia Portuguesa Mundial)*\
 > *"For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life." (John 3:16, KJV)*
