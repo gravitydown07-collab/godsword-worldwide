@@ -20,18 +20,18 @@ All translated prose was written with AI help and is **awaiting native-speaker r
 |---|---|---|---|
 | English (original) | [en](en/) | King James Version | Draft, final Scripture accuracy check in progress |
 | Español | [es](es/) | Reina-Valera 1909 | Needs native review |
-| Français | [fr](fr/) | Louis Segond 1910 | Draft, coming soon |
-| Deutsch | [de](de/) | Luther 1912 | Draft, coming soon |
-| Italiano | [it](it/) | Diodati, 1821 revision (1885 printing) | Draft, coming soon |
-| Português | [pt](pt/) | Bíblia Portuguesa Mundial (public-domain dedication; draft text) | Draft, coming soon |
-| Русский | [ru](ru/) | Synodal Translation (1876) | Draft, coming soon |
-| العربية | [ar](ar/) | Smith & Van Dyck (1865) | Draft, coming soon |
-| हिन्दी | [hi](hi/) | Hindi Bible, 1914 (BFBS, Allahabad) | Draft, coming soon |
-| తెలుగు | [te](te/) | Pending: public-domain edition not yet transcribed | Draft, coming soon |
-| Kiswahili | [sw](sw/) | Kitabu cha Agano Jipya, 1883 (BFBS), New Testament only | Draft, coming soon |
-| 简体中文 | [zh-Hans](zh-Hans/) | 官话和合本 1919 (original text, converted to simplified characters) | Draft, coming soon |
-| 日本語 | [ja](ja/) | 大正改訳 1917 (New Testament); 明治元訳 1887 (Old Testament) | Draft, coming soon |
-| 한국어 | [ko](ko/) | 셩경 개역 1938 | Draft, coming soon |
+| Français | [fr](fr/) | Louis Segond 1910 | Needs native review |
+| Deutsch | [de](de/) | Luther 1912 | Needs native review |
+| Italiano | [it](it/) | Diodati, 1821 revision (1885 printing) | Needs native review |
+| Português | [pt](pt/) | Bíblia Portuguesa Mundial (public-domain dedication; draft text) | Needs native review |
+| Русский | [ru](ru/) | Synodal Translation (1876) | Needs native review |
+| العربية | [ar](ar/) | Smith & Van Dyck (1865) | Needs native review |
+| हिन्दी | [hi](hi/) | Hindi Bible, 1914 (BFBS, Allahabad) | Needs native review; some verses pending |
+| తెలుగు | [te](te/) | Pending: public-domain edition not yet transcribed | Needs native review; all verses pending |
+| Kiswahili | [sw](sw/) | Kitabu cha Agano Jipya, 1883 (BFBS), New Testament only | Needs native review; Old Testament verses pending |
+| 简体中文 | [zh-Hans](zh-Hans/) | 官话和合本 1919 (original text, converted to simplified characters) | Needs native review |
+| 日本語 | [ja](ja/) | 大正改訳 1917 (New Testament); 明治元訳 1887 (Old Testament) | Needs native review |
+| 한국어 | [ko](ko/) | 셩경 개역 1938 | Needs native review |
 
 ## Corrections are welcome
 
