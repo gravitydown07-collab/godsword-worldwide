@@ -18,20 +18,20 @@ All translated prose was written with AI help and is **awaiting native-speaker r
 
 | Language | Folder | Bible edition | Status |
 |---|---|---|---|
-| English (original) | [en](en/) | King James Version | Draft, final Scripture accuracy check in progress |
-| Español | [es](es/) | Reina-Valera 1909 | Needs native review |
-| Français | [fr](fr/) | Louis Segond 1910 | Needs native review |
-| Deutsch | [de](de/) | Luther 1912 | Needs native review |
-| Italiano | [it](it/) | Diodati, 1821 revision (1885 printing) | Needs native review |
-| Português | [pt](pt/) | Bíblia Portuguesa Mundial (public-domain dedication; draft text) | Needs native review |
-| Русский | [ru](ru/) | Synodal Translation (1876) | Needs native review |
-| العربية | [ar](ar/) | Smith & Van Dyck (1865) | Needs native review |
-| हिन्दी | [hi](hi/) | Hindi Bible, 1914 (BFBS, Allahabad) | Needs native review; some verses pending |
-| తెలుగు | [te](te/) | Pending: public-domain edition not yet transcribed | Needs native review; all verses pending |
-| Kiswahili | [sw](sw/) | Kitabu cha Agano Jipya, 1883 (BFBS), New Testament only | Needs native review; Old Testament verses pending |
-| 简体中文 | [zh-Hans](zh-Hans/) | 官话和合本 1919 (original text, converted to simplified characters) | Needs native review |
-| 日本語 | [ja](ja/) | 大正改訳 1917 (New Testament); 明治元訳 1887 (Old Testament) | Needs native review |
-| 한국어 | [ko](ko/) | 셩경 개역 1938 | Needs native review |
+| English (original) | [en](en/) | King James Version | Scripture accuracy checked (KJV, 1769 text) |
+| Español | [es](es/) | Reina-Valera 1909 | STATUS_es |
+| Français | [fr](fr/) | Louis Segond 1910 | STATUS_fr |
+| Deutsch | [de](de/) | Luther 1912 | STATUS_de |
+| Italiano | [it](it/) | Diodati, 1821 revision (1885 printing) | STATUS_it |
+| Português | [pt](pt/) | Bíblia Portuguesa Mundial (public-domain dedication; draft text) | STATUS_pt |
+| Русский | [ru](ru/) | Synodal Translation (1876) | STATUS_ru |
+| العربية | [ar](ar/) | Smith & Van Dyck (1865) | STATUS_ar |
+| हिन्दी | [hi](hi/) | Hindi Bible, 1914 (BFBS, Allahabad) | STATUS_hi |
+| తెలుగు | [te](te/) | Pending: public-domain edition not yet transcribed | STATUS_te |
+| Kiswahili | [sw](sw/) | Kitabu cha Agano Jipya, 1883 (BFBS), New Testament only | STATUS_sw |
+| 简体中文 | [zh-Hans](zh-Hans/) | 官话和合本 1919 (original text, converted to simplified characters) | STATUS_zh-Hans |
+| 日本語 | [ja](ja/) | 大正改訳 1917 (New Testament); 明治元訳 1887 (Old Testament) | STATUS_ja |
+| 한국어 | [ko](ko/) | 셩경 개역 1938 | STATUS_ko |
 
 ## Corrections are welcome
 
