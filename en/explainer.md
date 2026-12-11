@@ -16,7 +16,7 @@ Everything else, the teaching, the notes, and the invitations, is explanation, n
 
 ## It's free
 
-No cost, no account, no ads, no tracking. Copy it, print it, share it.
+No cost, no account, no ads. This project asks nothing of you and collects nothing about you. Copy it, print it, share it.
 
 ## How it travels
 

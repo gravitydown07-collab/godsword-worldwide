@@ -6,7 +6,7 @@ Friends,
 
 This is a small, free collection of teachings, invitations, short lines, and Bible verses, offered in as many languages as we can do faithfully, so anyone can read God's Word in the language they think and pray in.
 
-- **It's free.** No cost, no account, no ads, no tracking. Copy it, print it, read it aloud, pass it on.
+- **It's free.** No cost, no account, no ads. This project asks nothing of you and collects nothing about you. Copy it, print it, read it aloud, pass it on.
 - **The Bible text is public domain.** In every language we quote a public-domain Bible in full, with the King James Version beside it. [SOURCES.md](SOURCES.md) names every edition and says why it's public domain. If we can't yet confirm a public-domain text, the verse is marked *[verse pending public-domain source]* instead of being filled with something copyrighted or made up. Scripture is never machine-translated.
 - **It's offered, never forced.** Christ knocks; he doesn't break in. This travels through people and through channels people choose, and anyone can walk away at any time. It points people to real neighbors and local churches. It doesn't replace them.
 
@@ -19,7 +19,7 @@ All translated prose was written with AI help and is **awaiting native-speaker r
 | Language | Folder | Bible edition | Status |
 |---|---|---|---|
 | English (original) | [en](en/) | King James Version | Draft, final Scripture accuracy check in progress |
-| Español | [es](es/) | Reina-Valera 1909 | Draft, coming soon |
+| Español | [es](es/) | Reina-Valera 1909 | Needs native review |
 | Français | [fr](fr/) | Louis Segond 1910 | Draft, coming soon |
 | Deutsch | [de](de/) | Luther 1912 | Draft, coming soon |
 | Italiano | [it](it/) | Diodati, 1821 revision (1885 printing) | Draft, coming soon |
